@@ -1,7 +1,7 @@
 # Pinned install surface for reproducible scans / CI (runtime package still uses pyproject.toml)
 fastapi==0.162.5
 uvicorn==0.54.0
-pydantic==2.14.3
+pydantic==2.14.4
 mcp==1.1.2
 requests==2.32.3
 pyyaml==6.0.3
