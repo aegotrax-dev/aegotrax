@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-02T19:29:27.082931+00:00",
-  "days_covered_clones": 35,
-  "days_covered_views": 35,
-  "total_clones": 758,
-  "total_views": 79,
-  "sum_of_daily_unique_clones": 265,
-  "sum_of_daily_unique_views": 32,
+  "last_updated": "2026-12-03T23:03:26.418220+00:00",
+  "days_covered_clones": 37,
+  "days_covered_views": 37,
+  "total_clones": 788,
+  "total_views": 80,
+  "sum_of_daily_unique_clones": 285,
+  "sum_of_daily_unique_views": 33,
   "note": "Each day counted once. Unique numbers are summed per day, so the same visitor on different days is counted again."
 }
