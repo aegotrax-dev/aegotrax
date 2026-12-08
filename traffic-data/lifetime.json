@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-07T05:32:17.905394+00:00",
-  "days_covered_clones": 40,
-  "days_covered_views": 40,
-  "total_clones": 833,
+  "last_updated": "2026-12-08T09:14:30.334472+00:00",
+  "days_covered_clones": 42,
+  "days_covered_views": 42,
+  "total_clones": 852,
   "total_views": 81,
-  "sum_of_daily_unique_clones": 315,
+  "sum_of_daily_unique_clones": 328,
   "sum_of_daily_unique_views": 34,
   "note": "Each day counted once. Unique numbers are summed per day, so the same visitor on different days is counted again."
 }
